@@ -64,18 +64,12 @@ You'll obviously need to put clothes on the card you're snowflaking for this ste
 
 Take note that the clothes under "Uniform" are the clothes that will appear on the card. If you want the clothes on your card to be different, you can do two sets of snowflakes, one that's correct and one that has the changed clothes. Follow section 3.4 on how to merge them together.
 
-NOTE: This only works on characters that are medium size and weight, if you try it with any other options you will get an invisible body and no clothes. You have two options if this is the case:
-
-1. Make the character regular size and weight just for the snowflake, and follow section 3.4 on how to merge snowflaked cards with the correct ones
-
-2. Follow part 3 instead
-
 If you want a custom background, now's a good time to follow part 1. Make sure to ignore step 5 and to not restore backgrounds.
 
 1. Open ReiEdit, load your game save (not the individual card), select the card you just gave clothes to and export it. Make a backup of that just in case.
 
 2. Open AA2Snowflake, select the Clothes tab and select the gender of the card you're snowflaking.
-3. Load your newly exported card, and click save.
+3. Load your newly exported card, and click save. (This can take a minute or two if you moved poses in part 3.1)
 
 4. Open AA2Edit, and click new character (based on the gender of your card)
 
@@ -109,9 +103,7 @@ If you wish to preserve clothing data (for the person who downloads this card to
 
 If you don't, skip to step (1.)
 
-If you do but your card has a height/weight other than normal you'll do this step in 3.2, so skip to step (1.)
-
-If you're still reading this and the three questions above don't apply to you, to preserve clothing data just follow Part 2 with your card, and hold on to the card you end up until the very end of the guide.
+If you do, to preserve clothing data just follow Part 2 with your card, and hold on to the card you end up until the very end of the guide.
 
 1. Open AA2Snowflake, go to the Poses tab and in the group where it says "Part 3.1: Move poses to maker", click backup.
 
@@ -139,10 +131,6 @@ Once the poses have been moved and picked a pose that you want your card to have
 2. In the "Part 3.2: Select pose" section, enter the number of the pose you picked for the card
 
 3. Click set
-
-If you want to preserve clothing data but your character was not normal height/weight, now's the time to do that.
-
-1. Follow part 2 and hold onto the card that you make until the very end.
 
 Now this pose is set for all personalities in the maker, to prepare you for the next step:
 
@@ -193,7 +181,7 @@ Your card is now fully snowflaked, except for the fact that it has the wrong per
 
 a. If you are not preserving clothing data, select the backup you made right at the start of the guide.
 
-b. If you are preserving clothing data, select the card you produced via part 2 in step 3.1 OR in 3.2 if your character is not standard height/weight
+b. If you are preserving clothing data, select the card you produced via part 2 in step 3.1
 
 3- Click the "Replace Card Face" button and find the card you made in step 3.3
 
