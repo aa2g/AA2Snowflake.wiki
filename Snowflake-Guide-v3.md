@@ -36,8 +36,6 @@ You should also list the mods that you use in the card in the description, but i
 
 Make sure to make a backup of your card before you start making a snowflake, you don't want to lose all that hard work after a single fuckup.
 
-NOTE: Make sure AA2Edit is closed before you do anything in AA2Snowflake, or you run the risk of breaking your game
-
 -------------------------
 Part 1: Custom Background
 -------------------------
