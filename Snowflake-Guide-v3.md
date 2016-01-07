@@ -1,6 +1,7 @@
 Snowflake Guide v3
 (v2 available at http://pastebin.com/LNGBZL0K)
 
+Written for AA2Snowflake v1.1
 ------------
 Requirements
 ------------
@@ -54,7 +55,9 @@ This is how simple it is now:
 
 Now your card has a custom background, if you want to restore the background to what it was originally click Restore or Restore All if you changed multiple backgrounds.
 
-If you want to change the picture in the roster ingame, have a look at JG2_CPL (upillu3022 on uppervolta)
+You can do the same process for changing borders (must be 800x1200 TGAs though)
+
+If you want to change the picture in the roster ingame, you can now do that in AA2Snowflake in the image face changer (check out section 3.4)
 
 -------------------------
 Part 2: Assigning clothes
@@ -113,9 +116,9 @@ DO NOT click move, do not click restore, do not pick up $200, immediately click 
 
 If you ignored the warning and clicked move without making a backup, you've fucked up your editor for normal use outside of snowflaking, and can only fix it by reinstalling. Dumbass.
 
-While that is all happening, take a look at the poses you want your character to have on the snowflake.
+While that is all happening, take a look at the poses and eyebrows you want your character to have on the snowflake.
 
-The pictures of female poses are located in the DIY Personality Pack you downloaded as a requirement, while the male ones are here:
+The pictures of female poses and eyebrows are located in the DIY Personality Pack you downloaded as a requirement, while the male ones are here:
 
 http://imgur.com/DRnldtJ,8GmtcC4,bXDG1Tk,LDkVmgC,chlbl7J,ZIpAux7,F5bEJci,BKtOwf4,IeiUgEF,pY81ySZ,KuWJCW5#0 (it's a working link)
 
@@ -124,11 +127,13 @@ http://imgur.com/DRnldtJ,8GmtcC4,bXDG1Tk,LDkVmgC,chlbl7J,ZIpAux7,F5bEJci,BKtOwf4
 ---------------------
 3.2: Setting the pose
 
+Note: If your editor starts spamming that it can't load jg2e01_00_00.pp, you can ignore it and still snowflake
+
 Once the poses have been moved and picked a pose that you want your card to have, setting that pose is a very easy step:
 
 1. Open AA2Snowflake and go to the poses tab
 
-2. In the "Part 3.2: Select pose" section, enter the number of the pose you picked for the card
+2. In the "Part 3.2: Select pose" section, enter the number of the pose and/or eyebrows you picked for the card
 
 3. Click set
 
