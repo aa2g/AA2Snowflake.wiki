@@ -1,7 +1,7 @@
 Snowflake Guide v3
 (v2 available at http://pastebin.com/LNGBZL0K)
 
-Written for AA2Snowflake v1.1
+Written for AA2Snowflake v1.2
 
 ------------
 Requirements
@@ -103,12 +103,6 @@ As of writing, AA2Snowflake only has support for the base 24 personalities so no
 ---------------
 3.1: Setting Up
 
-If you wish to preserve clothing data (for the person who downloads this card to be able to have the clothing on the card already set ingame rather than just the card), you need to do a few extra steps
-
-If you don't, skip to step (1.)
-
-If you do, to preserve clothing data just follow Part 2 with your card, and hold on to the card you end up until the very end of the guide.
-
 1. Open AA2Snowflake, go to the Poses tab and in the group where it says "Part 3.1: Move poses to maker", click backup.
 
 DO NOT click move, do not click restore, do not pick up $200, immediately click the backup button. Make a manual backup of jg2e01_00_00.pp in your AA2Edit data folder if you're paranoid.
@@ -122,8 +116,6 @@ While that is all happening, take a look at the poses and eyebrows you want your
 The pictures of female poses and eyebrows are located in the DIY Personality Pack you downloaded as a requirement, while the male ones are here:
 
 http://imgur.com/DRnldtJ,8GmtcC4,bXDG1Tk,LDkVmgC,chlbl7J,ZIpAux7,F5bEJci,BKtOwf4,IeiUgEF,pY81ySZ,KuWJCW5#0 (it's a working link)
-
-(Eyebrow settings aren't supported as of writing)
 
 ---------------------
 3.2: Setting the pose
@@ -183,14 +175,31 @@ Your card is now fully snowflaked, except for the fact that it has the wrong per
 
 1. Open AA2Snowflake and go to the Card Replacer tab
 
-2. Click open, and find:
+2. Click open, and find the card you have just produced
 
-a. If you are not preserving clothing data, select the backup you made right at the start of the guide.
-
-b. If you are preserving clothing data, select the card you produced via part 2 in step 3.1
-
-3- Click the "Replace Card Face" button and find the card you made in step 3.3
+3- In the popup, change the personality of the card to the correct one
 
 4- Save
 
 Now you're finally done. Wasn't that easier than using aa2decrypt?
+
+-----------
+Extras
+-----------
+AA2Snowflake has an experimental AA2Edit card resolution patcher, allowing you to change the resolution of the output card in the maker. Keep a backup of your AA2Edit.exe as it might not work correctly.
+
+1. Open AA2Snowflake and go to the Patcher tab
+
+2. Click "Load" and find the AA2Edit.exe you want to patch
+
+If the AA2Edit is compatible with the patcher, it will tell you in the information provided, and it might not be 100% accurate
+
+3. Select the card size you would like the maker to output in the top left slider
+
+4. Select the render resolution
+
+This is the resolution that the maker uses to render the cards. Higher resolutions produce higher quality output but has side effects (the text is displayed weirdly). The maker of the original aa2mpatcher recommends that you set this to at least 2x for anything other than the smallest card size.
+
+5. Click patch.
+
+Make sure you have a backup .exe before this point.
