@@ -1,16 +1,16 @@
 Snowflake Guide v3
 (v2 available at http://pastebin.com/LNGBZL0K)
 
-Written for AA2Snowflake v1.2
+Written for AA2Snowflake v2.0
 
 ------------
 Requirements
 ------------
-ReiEdit (http://www.hongfire.com/forum/showthread.php/430353?p=3565250#post3565250)
-
 AA2Snowflake (https://github.com/aa2g/AA2Snowflake)
 
-DIY Personality Pack (https://www.mediafire.com/?tznc1c8dyj27j8i) (not a mod)
+ReiEdit (http://www.hongfire.com/forum/showthread.php/430353?p=3565250#post3565250) (_Depends on if you need it, read through the whole guide first_)
+
+DIY Personality Pack (https://www.mediafire.com/?tznc1c8dyj27j8i) (_not a mod, only required for reference in advanced snowflaking_)
 
 ------------
 Introduction
@@ -66,11 +66,17 @@ Part 2: Assigning clothes
 
 You'll obviously need to put clothes on the card you're snowflaking for this step. Load the card into a game save (it's easier to sort through ReiEdit if it's a new class), and change the clothes your card is wearing and click "single" to save those clothes.
 
+**Note:** If you've already exported the uniform you want to use as a .cloth file (in-game this is achieved by saving a uniform instead of clicking "single" or "all"), you can skip using ReiEdit entirely. Just load the card you want to put clothing on into the Card Replacer tab, click "Load .cloth" on the window that pops up and navigate to your .cloth file (located in your data\save\cloth folder). This will **only** set the main uniform clothing as it is what's displayed on the snowflaked card, if you want to set clothing for all 4 outfits you have to use ReiEdit.
+
 Take note that the clothes under "Uniform" are the clothes that will appear on the card. If you want the clothes on your card to be different, you can do two sets of snowflakes, one that's correct and one that has the changed clothes. Follow section 3.4 on how to merge them together.
 
 If you want a custom background, now's a good time to follow part 1. Make sure to ignore step 5 and to not restore backgrounds.
 
-1. Open ReiEdit, load your game save (not the individual card), select the card you just gave clothes to and export it. Make a backup of that just in case.
+1a. Open ReiEdit, load your game save (not the individual card), select the card you just gave clothes to and export it. Make a backup of that just in case.
+
+**OR**
+
+1b. Open AA2Snowflake, select the Card Replacer tab, open the card, click "Load .cloth" and find the .cloth file you want to be displayed on the card, and save.
 
 2. Open AA2Snowflake, select the Clothes tab and select the gender of the card you're snowflaking.
 3. Load your newly exported card, and click save. (This can take a minute or two if you moved poses in part 3.1)
@@ -91,14 +97,11 @@ This is a much more complicated process than both parts 1 and 2 (but this versio
 
 This will fuck up your normal poses and fuck up a lot of other stuff, but that's why we have the restore feature.
 
-Your character height determines the camera position on the card, this can be only be changed by using the AA2EditPatcher ( https://mega.co.nz/#!FwwkiY7a!6qRVKyD9yUh6SvN3lC6WZSpGJnNLfuBjlCSB7nxTpjc ), albeit with limited options and even then it may not work / corrupt your exe)
+~~Your character height determines the camera position on the card~~ 
+**New in v2.0**: You can now change camera position using .icf files. More in section 3.3.
 
-Small characters will have the camera over their heads, and tall/large ones will have it under their waist.
-
-The personality that you pick for your card will determine where the camera is pointing from left to right.
-To be able to change this whilst keeping your normal personality intact will be covered in a later step.
-
-As of writing, AA2Snowflake only has support for the base 24 personalities so no append or custom personalities can be done with this guide (check out v2 of the guide)
+~~As of writing, AA2Snowflake only has support for the base 24 personalities~~
+**New in v2.0**: All custom and append personalities are fully supported. They are dynamically loaded, so .XML files are not needed unlike ReiEdit.
 
 ---------------
 3.1: Setting Up
@@ -115,77 +118,97 @@ While that is all happening, take a look at the poses and eyebrows you want your
 
 The pictures of female poses and eyebrows are located in the DIY Personality Pack you downloaded as a requirement, while the male ones are here:
 
-http://imgur.com/DRnldtJ,8GmtcC4,bXDG1Tk,LDkVmgC,chlbl7J,ZIpAux7,F5bEJci,BKtOwf4,IeiUgEF,pY81ySZ,KuWJCW5#0 (it's a working link)
+http://imgur.com/DRnldtJ,8GmtcC4,bXDG1Tk,LDkVmgC,chlbl7J,ZIpAux7,F5bEJci,BKtOwf4,IeiUgEF,pY81ySZ,KuWJCW5#0 (it's a working link, I got confused too)
+
+**New in v2.0**: You can also use the in-app pose viewer under the Plugins menu, but quality and user experience is not guaranteed.
 
 ---------------------
 3.2: Setting the pose
 
-Note: If your editor starts spamming that it can't load jg2e01_00_00.pp, you can ignore it and still snowflake
+_Note: If your editor starts spamming that it can't load jg2e01_00_00.pp, you can ignore it and still snowflake_
+
+Now would be a very good time to back up your poses by clicking "Backup All" in the box for 3.2. Don't do it a second time, you'll only be overwriting the backup with your modifications.
 
 Once the poses have been moved and picked a pose that you want your card to have, setting that pose is a very easy step:
 
 1. Open AA2Snowflake and go to the poses tab
 
-2. In the "Part 3.2: Select pose" section, enter the number of the pose and/or eyebrows you picked for the card
+2. Select the personality you want to set the pose for.
 
-3. Click set
+3. In the "Part 3.2: Select pose" section, enter the number of the pose and/or eyebrows you picked for the card
+
+4. Click set
 
 Now this pose is set for all personalities in the maker, to prepare you for the next step:
 
 ---------------------------------------
-3.2.1: Picking your display personality
+3.3: Changing the camera angle
 
-This part is the easiest, but takes the longest amount of time. 
+Now would be a very good time to back up your camera positions by clicking "Backup All" in the box for 3.3. Don't do it a second time, you'll only be overwriting the backup with your modifications.
+
+This part is the easiest, but takes the longest amount of time. Some might dare to say it's the most fun part.
 
 All you have to do is this:
 
-1. Make a copy of your original card and load it into AA2Edit
+1. Load the card (via "New Character")
 
-2. Select a different personality to the one the card currently has
+2. Fiddle with the values in the boxes
 
-3. Save it and have a look at the result
+3. Save the card and have a look at the result
 
 4. Repeat steps 2-3 until desired result
 
-If you end up with the same personality you started with, you can just end snowflaking right here:
+If you're clueless as to what each value is, here's a very good summary by @aa2gcoder (AKA hardlinker-anon), chuck him a few stars on his projects
 
-Follow the steps in part 2 without restoring anything and you're done. You can now restore everything, and restore your poses if you want to stop snowflaking or leave it since it takes a while to move
+```
+X rotation is in degrees
+Y rotation is in degrees
+Z rotation is in degrees
+Zoom is in arbitrary units
+FOV is in radians
+X translation is in units, axis rotates with Y, Z rotation
+Y translation is in units, axis rotates with X, Z rotation
+Z translation is in units, axis rotates with X, Y rotation
 
-If you end up with a different personality, keep following the guide:
+Zoom - Setting it to 0 effectively places your viewpoint inside her boobs(assuming the default (X, Y, Z) translation) while setting it to 99 makes her occupy ~1/3 of the card.
+
+Translation - Pretty straight forward: X=0 is mid screen horizontally, -1 is slightly to the right, -5 almost out of the frame (only Lively's right elbow is visible). Same for other axes.
+
+There is a difference between Z-axis translation and zoom - zoom is fixed to the camera view while z-translation follows your X, Y rotation. So if X,Y rotations = 0 then zoom and z-translation move along the same axis. If, say, Y rotation = 90° - Z+ translation will move to the right and Z- to the left. The distance is the same as far as I could tell.
+```
 
 ---------------------------------
-3.3: Changing personality symbols
+Finishing touches
 
-Since the personality of your actual card doesn't match the one that you've chosen, you'll have to patch it to show the one that you want.
-
-1. Open AA2Snowflake and go to the poses tab and have a look at the "Part 3.3: Change displayed personality" section
-
-2. Set the combobox on the left to the personality that your original card has
-
-3. Set the one on the right to the personality of the one you liked the most in step 3.2.1
-
-4. Click set
-
-Now follow part 2 with the card you ended up with in step 3.2.1, and you should have a personality symbol with the one you patched.
-
----------------------------
-3.4: Changing the card face
-
-Your card is now fully snowflaked, except for the fact that it has the wrong personality. This step fixes that, and is the final step.
-
-1. Open AA2Snowflake and go to the Card Replacer tab
-
-2. Click open, and find the card you have just produced
-
-3- In the popup, change the personality of the card to the correct one
-
-4- Save
-
-Now you're finally done. Wasn't that easier than using aa2decrypt?
+The desired result you exported in the last section is your final card, which is a bit anti-climactic. Still though, wasn't that easier than using aa2decrypt?
 
 -----------
 Extras
 -----------
+
+---------------------
+Changing the card face
+
+If you want to just change what's displayed on the card .png without breaking the card data, there's a tab especially for that.
+
+1. Open AA2Snowflake and go to the Card Replacer tab
+
+2. Click open, and find the card you want to change
+
+3. Click the "Replace Card Face" button (picture with a plus in the bottom right) and find the new .png you want to be on the cover of the card
+
+4. Save
+
+------------------
+Card Info
+
+When you open a card in the card replacer tab, a window will pop up with info about the card. You can change this and click save for quick editing of values of the card. 
+
+One thing that's notable is that the bio textbox allows up to 480 bytes (approximately 480 normal ASCII characters), which is almost double that of ReiEdit's and frontier launcher's limit of 256. This is due to an oversight in how text is saved in Japanese locale, but I've managed to bypass it in AA2Snowflake.
+
+-------------------
+Resolution changer
+
 AA2Snowflake has an experimental AA2Edit card resolution patcher, allowing you to change the resolution of the output card in the maker. Keep a backup of your AA2Edit.exe as it might not work correctly.
 
 1. Open AA2Snowflake and go to the Patcher tab
